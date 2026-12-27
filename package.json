@@ -1,0 +1,12 @@
+{
+  "name": "marketplace-security-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local application security course project with safe vulnerability demonstrations and mitigations",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
